@@ -8,7 +8,7 @@ Before doing anything it is important that you make sure that the data on your c
     *   As a rule: collaborators **never** push to the master branch. 
     *   If you work in your own fork: open a new (feature-) branch in which you'll work. 
 
-<a href="url"><img src="https://dl.dropboxusercontent.com/s/pqbe18clhyatu4c/Screenshot%202017-07-18%2013.48.55.png?dl=0" align="centre" height="400px"/></a>
+<img src="https://dl.dropboxusercontent.com/s/pqbe18clhyatu4c/Screenshot%202017-07-18%2013.48.55.png?dl=0" align="centre" width="65%"/>
 
 
 ### prepare to work on a task
@@ -17,7 +17,7 @@ Now that you are up-to-date with the latest changes, it's time to prepare a work
 *   don't forget to publish the branch so that others can see what you are working on!
     *   try to give your branch a sensible name to help others understand what you do. 
 
-<a href="url"><img src="https://dl.dropboxusercontent.com/s/uy3lygbp89pop53/a1f56d02-3a5d-11e7-8799-23c7ba5e5106.png?dl=0" align="centre" height="400px"/></a>
+<img src="https://dl.dropboxusercontent.com/s/uy3lygbp89pop53/a1f56d02-3a5d-11e7-8799-23c7ba5e5106.png?dl=0" align="centre" width="65%"/>
 
 ### open files
 There is a handy shortcut in the desktop client to open files directly:
