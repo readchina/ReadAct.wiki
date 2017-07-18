@@ -10,4 +10,4 @@ To contribute to *ReadingData* you also need to install either the [gitHub deskt
 If this is your first time collaborating on a project in this manner, please take some time and read the basic documentation of gitHub. You need to understand the basic terminology of branches and [forks](https://help.github.com/articles/fork-a-repo/), how-to create a [pull-request](https://help.github.com/articles/about-pull-requests/), and what the difference is between push, pull, and fetch.
 
 You can find the documentation by clicking on your user icon on the top right corner of this page and selecting help.
-![Help me!](https://dl.dropboxusercontent.com/s/2g21qyixaf3h10c/Screenshot%202017-07-18%2013.05.28.png?dl=0)
+![Help me!](https://dl.dropboxusercontent.com/s/u0h8cuh5l998dbp/Screenshot%202017-07-18%2013.09.41.png?dl=0)
