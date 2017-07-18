@@ -7,3 +7,5 @@ However, to ensure that non-roman data remains readable.
 
 *!!! The csv files have to be stored in **UTF-8** encoding, and use **commas** as separators !!!*
 
+That also means you should avoid using ``,`` when inputting data. 
+
