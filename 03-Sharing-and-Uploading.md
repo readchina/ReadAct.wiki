@@ -28,4 +28,4 @@ You have to decide where your changes should be added:
 There are now two options:
 *   Either your changes can be merge directly without additions or correction. In this case the branch can safely be deleted. This only occurs on the server, you will have to do this manually on your hard-drive. 
 *   If a collaborator requests further changes to your work, you can simply keep adding commits to the branch from which you opened the pull request. Once these are done your work will get pulled in. 
-    *   If you don's see the green "Able to merge" sign there are problems with your work. In this case please request a review by selecting a reviewer from the upper right corner of this windows (above inamoto4 is a suggested reviewer). 
+    *   If you don's see the green "Able to merge" sign there are problems with your work. In this case please request a [review](https://help.github.com/articles/requesting-a-pull-request-review/) by selecting a reviewer from the upper right corner of this windows (above inamoto4 is a suggested [reviewer](https://help.github.com/articles/about-pull-request-reviews/)). 
