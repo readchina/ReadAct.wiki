@@ -1,6 +1,6 @@
 ### Committing your changes
 
-Saving in changes in your spreadsheet editor, simply stores your changes to the files on your hard-drive. By [*committing*](https://help.github.com/articles/github-glossary/#commit) these changes in git, you create a backup of these changes, that can be shared using the GitHub servers. You can make as many commits as you like, ie. you can finish a file in as many sittings as you like, and once you committed these changes you can also start working from one computer and finish from another.
+Saving changes in your spreadsheet editor, simply stores your changes to the files on your hard-drive. By [*committing*](https://help.github.com/articles/github-glossary/#commit) these changes in git, you create a backup of these changes, that can be shared using the GitHub servers. You can make as many commits as you like, ie. you can finish a file in as many sittings as you like, and once you committed these changes you can also start working from one computer and finish from another.
 
 To commit changes simply go back to the GitHub application. Inside the app you will see a message with a summary of the changes to the file since your last commit. Simply type a commit message into the input box that will help you remember where you left off and click >>commit changes<<. 
 
