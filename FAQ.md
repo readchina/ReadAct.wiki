@@ -1,5 +1,3 @@
-## FAQ
-
 #### Where can I find the language code for transcriptions of Mongolian names in Chinese characters, portuguese, latin, …?
 
 We use the same language codes as are common on the web [ISO 639-1 / RFC 5646](https://tools.ietf.org/html/rfc5646). Just click on the link to find out more. 
