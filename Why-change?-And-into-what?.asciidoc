@@ -5,8 +5,8 @@ We tried hard to come to a more logical model, which would make it possible for 
 Our ReadingData folder contains a helper folder, where you find the data dictionary, which is important to look up under any circumstances, as it defines the possible content and format of any cell in our database.
 Apart from the helper folder you'll find our actual data. Those are related to each other and shall therefore be solely designated with their ID (aka key). 
 
-We've got the following tables:  
-***Act***  
+We've got the following tables:      
+**Act**    
 Our act table is probably the most important innovation in our database model. 
 It basically connects our two former tables, i.e. the text table and the persons table.
 Every single act is a new line, i.e. every exchange of goods, every reading experience of a certain book, any copying and distribution of a text by a person. 
