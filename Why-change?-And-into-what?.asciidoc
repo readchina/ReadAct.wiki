@@ -2,7 +2,8 @@ So far we used to work on two Excel spreadsheets, which did neither contain comp
 
 We tried hard to come to a more logical model, which would make it possible for a software like Gephi to visualize our data.
 
-Our ReadingData folder contains a helper folder, where you find the [data dictionary](https://github.com/LenaHenningsen/ReadingData/blob/master/data/helper/data_dictionary.csv), which is important to look up under any circumstances, as it defines the possible content and format of any cell in our database.
+Our ReadingData folder contains a helper folder, where you find the 
+[data dictionary](https://github.com/LenaHenningsen/ReadingData/blob/master/data/helper/data_dictionary.csv), which is important to look up under any circumstances, as it defines the possible content and format of any cell in our database.
 Apart from the helper folder you'll find our actual data. Those are related to each other and shall therefore be solely designated with their ID (aka key). 
 
 We've got the following tables:      
