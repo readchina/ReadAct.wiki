@@ -15,7 +15,7 @@ Before doing anything it is important that you make sure that the data on your c
 Now that you are up-to-date with the latest changes, it's time to prepare a workspace for yourself. 
 *   switch to the branch you wish to work on, or create a new one.
 *   don't forget to publish the branch so that others can see what you are working on!
-    *   try to give your branch a sensible name to help others understand what you do. 
+    *   try to give your branch a sensible name to help others understand what you intend to do, e.g if you input new persons name your branch with the id range that you plan to work on ``P0200-P0259-input``. 
 
 <img src="https://dl.dropboxusercontent.com/s/uy3lygbp89pop53/a1f56d02-3a5d-11e7-8799-23c7ba5e5106.png?dl=0" align="centre" width="65%"/>
 
