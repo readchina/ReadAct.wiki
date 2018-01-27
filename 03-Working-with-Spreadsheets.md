@@ -35,7 +35,7 @@ You can copy all new place names into the `test` column like this:
 | PL0005 | Xuanhua | Taiyuan |  |
 | PL0006 | Sichuan | Shanghai |  |
 
-To create new entries and assign new IDs you want to know which names are already in the database and which aren’t. This is where the lookup function come in handy. 
+To create new entries and assign new IDs you want to know which names are already in the database and which aren’t. This is where the vertical lookup function comes in handy. 
 
 Select (click) in the cell D2, and enter the following function. You can find a list of available function by clicking on the function wizard or by tipping directly into the function bar next to it: 
 
@@ -51,6 +51,8 @@ This will look at `C2` and compare it to the contents of column `B` (up to `B100
 | PL0004 | Chengdu | Shanghai | Shanghai |
 | PL0005 | Xuanhua | Taiyuan | #N/A |
 | PL0006 | Sichuan | Shanghai | Shanghai |
+
+There are hundreds of functions available to help you work on the spreadsheet. Many are self-explanatory like `SUM` or `COUNT`, other notable functions include `COUNTIF`, and `TRIM`.
 
 ### Filters
 Next up we ll activate filters on the table by clicking `auto-filter.`
@@ -85,6 +87,6 @@ You can search for:
 `[:digit:]{4}[:space:]?-[:space:]?[:digit:]{4}` 
 to find every instance of four numbers followed by on or zero whitespaces, followed by a minus, followed by …  
 
-The possibilities are endless. For more advanced cases you can use regular expressions inside of functions, or use regular expressions for replacements. Even if the sources are not 100% consistent, you can quickly deal with the majority of cases that is. Which will give you time to focus on only those cases that actually require manual attention. Another great use of regular expressions is to check you own data for inconsistencies, do all your dates have 4 digits, are there any commas in your notes or comments?
+The possibilities are endless. For more advanced cases you can use regular expressions inside of functions, or use regular expressions for replacements. Even if the sources are not 100% consistent, you can quickly deal with the majority of cases that are. Which will give you time to focus on only those cases that actually require manual attention. Another great use of regular expressions is to check you own data for inconsistencies, do all your dates have 4 digits, are there any commas in your notes or comments?
 
  
