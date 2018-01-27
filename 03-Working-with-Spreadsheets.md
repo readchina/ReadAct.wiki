@@ -55,7 +55,7 @@ This will look at `C2` and compare it to the contents of column `B` (up to `B100
 ### Filters
 Next up we ll activate filters on the table by clicking `auto-filter.`
 If you now click on the little arrow next to the `result` you can apply a filter. 
-Select`#N/A` and click OK. 
+Select`#N/A` and click OK to only display rows that have `#N/A` in the `result` column. 
 
 | place_ID | pace_name | test | result |
 |:--|:--|:--|:--|
