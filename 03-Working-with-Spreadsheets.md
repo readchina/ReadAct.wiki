@@ -89,4 +89,5 @@ to find every instance of four numbers followed by on or zero whitespaces, follo
 
 The possibilities are endless. For more advanced cases you can use regular expressions inside of functions, or use regular expressions for replacements. Even if the sources are not 100% consistent, you can quickly deal with the majority of cases that are. Which will give you time to focus on only those cases that actually require manual attention. Another great use of regular expressions is to check you own data for inconsistencies, do all your dates have 4 digits, are there any commas in your notes or comments?
 
- 
+### Outlook
+This was a quick run through of the basic modes of interacting with spreadsheets. There are endless tutorials online that can help you to find a solution to your specific task. One glaring omission is the use of [Pivot Tables](https://help.libreoffice.org/Calc/Creating_Pivot_Tables). While these are a valuable tool, they go beyond the scope of this wiki. If you are curious, you can click the last link to get started 
