@@ -18,8 +18,10 @@ Here is an example work-file (shortened) for place names. I have copied the firs
 | PL0004 | Chengdu |  |  |
 | PL0005 | Xuanhua |  |  |
 | PL0006 | Sichuan |  |  |
+| … | … |  |  |
 
-There are more efficient one step solutions to these examples, you should be able to figure them out quickly on your own. This is just to demonstrate some basic operations but to keep this short I ll reuse the same example in three separate steps. 
+
+There are more efficient one step solutions to these examples, you should be able to figure them out quickly on your own. This is just to demonstrate some basic operations but to keep this short I'll reuse the same example in separate steps. 
 
 ### Functions
 Lets say that you are working on text entries and have a bunch of potentially new place names.
@@ -66,6 +68,15 @@ Select`#N/A` and click OK to only display rows that have `#N/A` in the `result` 
 | PL0005 | Xuanhua | Taiyuan | #N/A |
 
 You can now copy the contents of `test` and add only those place names that you were looking for into `Place.csv`. 
+
+| place_ID | pace_name | test | result |
+|:--|:--|:--|:--|
+| PL0001 | China |Bonn | #N/A |
+| … | … | … | … |
+| PL0006 | Sichuan | Shanghai | Shanghai |
+| PL0007 | Bonn | | |
+| PL0008 | Hamburg | | |
+| PL0009 | Taiyuan | | |
 
 Once more you could have achieved this with just a single function, but this is just to explain how filters come in handy. 
 
