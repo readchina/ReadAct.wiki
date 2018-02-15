@@ -41,7 +41,7 @@ To create new entries and assign new IDs you want to know which names are alread
 
 Select (click) in the cell D2, and enter the following function. You can find a list of available function by clicking on the function wizard or by tipping directly into the function bar next to it: 
 
-`=VLOOKUP(C2,$B$1:$B$100,1, )`
+`=VLOOKUP(C2;$B$1:$B$100;1; )`
 
 This will look at `C2` and compare it to the contents of column `B` (up to `B100`). If the name appear in both columns `C` and `B` it will write, otherwise it will print #N/A. You can drag the function to the end of the rows you wish to check. 
 
