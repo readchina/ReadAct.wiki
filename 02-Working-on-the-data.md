@@ -16,7 +16,7 @@ Depending on your editor the following might look slightly different, but simila
 
 A common source of errors is the auto-formatting feature, applying unwanted changes to your input. To avoid this you can either disable auto-formatting all together, or treat the whole spreadsheet (esp.: `Person` and `Place`) as `text`, or you can treat only the columns known to cause Problems as text (as in the screenshot below).                     
 
-![libreOffice import settings](https:/dl.dropboxusercontent.com/s/avsinflfhxsicub/Screenshot%202018-11-19%20at%2010.44.35.png?dl=0)
+![libreOffice import settings](https://dl.dropboxusercontent.com/s/avsinflfhxsicub/Screenshot%202018-11-19%20at%2010.44.35.png?dl=0)
 
 
 ### Issues and Branches
