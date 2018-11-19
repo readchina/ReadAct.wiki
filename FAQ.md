@@ -7,3 +7,6 @@ No, the first thing to note is that we always use ``YYYY-MM-DD`` format for expr
 
 #### My source isn't really a book, should it still be in the text.csv table?
 So far yes. You can look [here](http://www.loc.gov/standards/mods/mods-outline-3-6.html#typeOfResource) for ways to categorise documents, that aren't books. In case of web resources just use the URI in the source field, e.g. ``https://en.wikipedia.org/wiki/Lu_Xun``. These do not require a separate entry in ``text.csv``
+
+#### My editor keeps changing numbers to something that I don't want.
+See the section on treating columns as text in this wiki. 
