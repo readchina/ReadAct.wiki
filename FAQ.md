@@ -9,4 +9,4 @@ No, the first thing to note is that we always use ``YYYY-MM-DD`` format for expr
 So far yes. You can look [here](http://www.loc.gov/standards/mods/mods-outline-3-6.html#typeOfResource) for ways to categorise documents, that aren't books. In case of web resources just use the URI in the source field, e.g. ``https://en.wikipedia.org/wiki/Lu_Xun``. These do not require a separate entry in ``text.csv``
 
 #### My editor keeps changing numbers to something that I don't want.
-See the section on treating columns as text in this wiki. 
+See the section on [treating columns as text](https://github.com/readchina/ReadingData/wiki/02-Working-on-the-data#libreoffice-csv-import-settings) in this wiki. 
