@@ -20,3 +20,20 @@ If you find a useful way of looking at the data, feel free to share it by adding
 The links are one way. That means that changes to the data tables made in the spreadsheet will not update the csv files. Because the lookup tables are linked to the first tables, new data will populate all other sheets. However, you need to updated (using paste-special) the display sheets manually. 
 
 The current graphics are displaying a) all primary sources that appear in readings acts, and how often they are mentioned, and b) the authors which appear in reading acts, with the number of distinct titles, and how often they are mentioned. 
+
+### Linking a LibreOffice sheet to the csv data. 
+
+Instead of copying data between `csv` and `ods` you can also link a sheet in LibreOffice to the corresponding table online. 
+
+1. Create a new empty sheet and select `Sheet > Link to External Data` in the menu bar. 
+
+1. Switch to your browser and select the csv file you want to import.
+   - Make sure you are selecting the correct `branch`
+   - Click on the `raw` button.  
+
+1. A new window or tab should be open in you browser. Copy the URL from the browser address bar, it should look something like this: `https://raw.githubusercontent.com/readchina/ReadAct/2.0-fiction/data/ActType.csv`
+
+1. Back in LibreOffice paster this URL into the `URL of external Data Source` form and hit enter. 
+   - adjust the csv column type as necessary, i.e. use `text` for all columns instead of `standard` 
+
+1. Confirm by clicking ok, you should now see all the data of the csv in your spreadsheet. 
